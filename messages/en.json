@@ -1,0 +1,288 @@
+{
+    "HomePage": {
+        "title": "Home",
+        "Hero": {
+            "badge": "Enrollment Open 2026",
+            "headline": "English in Ekibastuz that you actually want to learn",
+            "subheadline": "Forget boring rules. At Soile, we teach you to speak, understand, and think in English. Modern methods and live communication from the very first lesson.",
+            "cta": "Start Learning"
+        }
+    },
+    "Navigation": {
+        "courses": "Our Courses",
+        "about": "About Us",
+        "contacts": "Contacts",
+        "memories": "Memories",
+        "menu": "Menu",
+        "cta": "Start Learning",
+        "ctaMobile": "Sign Up"
+    },
+    "Footer": {
+        "rights": "Soile. All rights reserved.",
+        "location": "Ekibastuz, Kazakhstan"
+    },
+    "ImpactSection": {
+        "badge": "Why Choose Us",
+        "title": "Turning language learning into a lifestyle, not just a school subject.",
+        "description": "We created an ecosystem where results are inevitable. Soile's methodology combines academic precision with live communication, erasing language barriers from the very first lesson.",
+        "stats": {
+            "experience": {
+                "label": "Experience",
+                "value": "5+",
+                "description": "Years of success"
+            },
+            "graduates": {
+                "label": "Scale",
+                "value": "1500+",
+                "description": "Graduates in Ekibastuz"
+            },
+            "result": {
+                "label": "Result",
+                "description": "95% of our students pass IELTS at their target score or higher."
+            },
+            "team": {
+                "label": "Team",
+                "description": "Certified CELTA & TESOL teachers."
+            }
+        }
+    },
+    "FeaturesTabs": {
+        "ielts": {
+            "label": "IELTS",
+            "headline": "IELTS from A to Z",
+            "description": "Turnkey preparation program: from the first entrance test to receiving the coveted certificate. We don't just teach English; we analyze the examiner's logic, conduct Mock Tests, and work out individual strategies for each student. We also handle all the bureaucracy with exam registration."
+        },
+        "speaking": {
+            "label": "Speaking Club",
+            "headline": "Live communication at Maxicinema",
+            "description": "Going beyond classrooms! Every Friday at 17:30 we meet at Maxicinema. We watch world movie releases in the original, analyze live slang, fiercely discuss plots, and laugh. This is the best environment to forget the fear of mistakes and start freely expressing your thoughts among like-minded people."
+        },
+        "trips": {
+            "label": "Trips",
+            "headline": "Language tours and trips",
+            "description": "Combining learning with bright adventures. We organize educational trips abroad and atmospheric hikes in the mountains. This is full immersion: 24/7 in an English-speaking environment, team games, songs by the campfire, and real-life situations where English becomes the only way to communicate."
+        }
+    },
+    "TestimonialsSection": {
+        "alina": {
+            "quote": "I used to be afraid to speak, but the Speaking Club at the cinema changed everything. The atmosphere is so friendly that the fear of making mistakes disappears by itself. Now I watch movies without subtitles!",
+            "name": "Alina",
+            "designation": "Student, Level B2"
+        },
+        "daniyar": {
+            "quote": "I needed IELTS 7.0 for admission. Soile doesn't just teach the language, they explain the exam strategy. I scored 7.5! Huge thanks to the teachers for their support.",
+            "name": "Daniyar",
+            "designation": "Graduate 2025, IELTS 7.5"
+        },
+        "maxim": {
+            "quote": "I went with the Soile team to a language camp in the mountains. It was the best vacation! Full immersion, guitar by the campfire, and no Russian speech. Improved English faster than in six months of courses.",
+            "name": "Maxim",
+            "designation": "IT Specialist"
+        },
+        "ruslan": {
+            "quote": "Excellent school. I like that the groups are small and the teacher gives time to everyone. The material is presented in a modern way, without boring Soviet textbooks.",
+            "name": "Ruslan",
+            "designation": "Entrepreneur"
+        }
+    },
+    "MapSection": {
+        "title": "We are located here",
+        "address": "Ekibastuz, Mashkhur Zhusup St., 85B"
+    },
+    "CoursesPage": {
+        "Pricing": {
+            "badge": "Tariffs",
+            "title": "Choose your learning path",
+            "description": "Transparent prices. No hidden extra charges for study materials.",
+            "month": "/mo",
+            "includes": "Includes:",
+            "general": {
+                "title": "General English",
+                "subtext": "For life, travel, and work.",
+                "btn": "Sign Up",
+                "features": [
+                    "8 lessons per month (90 min each)",
+                    "Speaking practice 70% of the time",
+                    "Grammar without boring cramming",
+                    "Watching videos and discussions",
+                    "Groups up to 10 people"
+                ]
+            },
+            "pre_ielts": {
+                "title": "Pre-IELTS",
+                "subtext": "Smooth transition to Academic English.",
+                "btn": "Choose this course",
+                "features": [
+                    "8 lessons per month (90 min each)",
+                    "Introduction to exam format",
+                    "In-depth grammar (Level Up)",
+                    "Essay writing and text analysis",
+                    "Ideal for Pre-Intermediate level"
+                ]
+            },
+            "ielts_profi": {
+                "title": "IELTS Profi",
+                "subtext": "Powerful preparation for a high score.",
+                "btn": "Start Preparation",
+                "features": [
+                    "12 lessons per month (3 times a week)",
+                    "Full analysis of all 4 sections",
+                    "Regular Mock Tests (simulations)",
+                    "Individual Writing checking",
+                    "Strategies for scoring 7.0+"
+                ]
+            }
+        },
+        "FAQ": {
+            "heading": "Frequently Asked Questions",
+            "description": "Everything you wanted to know about studying at Soile. If you didn't find the answer, write to us on WhatsApp.",
+            "items": {
+                "faq-1": {
+                    "q": "How to find out my English level?",
+                    "a": "Before starting training, we conduct free testing (written and oral). It takes 15–20 minutes. Based on the results, the methodologist will select a group where you won't be bored, but it won't be too difficult either."
+                },
+                "faq-2": {
+                    "q": "What happens if I miss a class?",
+                    "a": "We understand that plans can change. If you warn in advance, we will offer to work out the topic with another group or provide lesson materials for self-study. Payment does not burn."
+                },
+                "faq-3": {
+                    "q": "Do I need to buy textbooks?",
+                    "a": "No, no hidden extra charges. All necessary materials (printouts, workbooks, access to videos) are already included in the course price."
+                },
+                "faq-4": {
+                    "q": "How many people are in a group?",
+                    "a": "We are for quality, not quantity. In standard General English groups — up to 10-12 people, in IELTS preparation groups — up to 8 people. The teacher manages to give time to everyone."
+                },
+                "faq-5": {
+                    "q": "Do you issue a certificate?",
+                    "a": "Yes! After successfully completing the level and passing the final test, you receive a branded Soile certificate confirming the CEFR level. It will be useful for your portfolio."
+                },
+                "faq-6": {
+                    "q": "Can I pay in installments?",
+                    "a": "Payment is made monthly. You don't need to pay immediately for six months in advance. We also often launch promotions when paying for 3 months — follow our Instagram."
+                }
+            }
+        }
+    },
+    "AboutPage": {
+        "title": "About Soile",
+        "p1": "Welcome to Soile, the leading English language school in Ekibastuz. Founded with a love for education and a commitment to excellence, we help students of all ages achieve fluency and self-confidence.",
+        "p2": "Our goal is to break down language barriers and open new possibilities. Whether you want to advance in your career, travel the world, or simply challenge yourself, we are here to support you at every step.",
+        "p3": "We believe in a communicative approach, small class sizes, and a friendly educational environment. Join us and become part of our growing family.",
+        "StorySection": {
+            "title": "A different approach to English.",
+            "description": "We are here to transform education in Ekibastuz, combining academic standards with the vibrant energy of communication.",
+            "stats": [
+                {
+                    "value": "5+",
+                    "label": "Years on the market"
+                },
+                {
+                    "value": "1500+",
+                    "label": "Graduates"
+                },
+                {
+                    "value": "20+",
+                    "label": "Teachers"
+                },
+                {
+                    "value": "98%",
+                    "label": "Enter Universities"
+                }
+            ],
+            "narrative": {
+                "title": "We were told that learning a language is hard and boring.",
+                "p1": "Previously, English was associated with cramming, old textbooks, and the fear of making mistakes. We decided to break this stereotype. Soile started not just as courses, but as a community where students feel free.",
+                "p2": "Today we use methods that work in real life, not just on paper. From Speaking Club at the cinema to IELTS preparation — every step is aimed at your real result."
+            }
+        },
+        "TeamSection": {
+            "title": "Our Team",
+            "description": "Our team consists of professionals who invest in the education of their students.",
+            "roles": {
+                "founder": "Founder & CEO",
+                "head": "Head of Education / IELTS 8.5",
+                "methodist": "Methodist & Kids Expert"
+            },
+            "members": [
+                {
+                    "name": "Aigerim",
+                    "role": "founder"
+                },
+                {
+                    "name": "Alisher",
+                    "role": "head"
+                },
+                {
+                    "name": "Elena",
+                    "role": "methodist"
+                },
+                {
+                    "name": "Zhasulan",
+                    "role": "founder"
+                },
+                {
+                    "name": "Elena",
+                    "role": "head"
+                },
+                {
+                    "name": "Nadezhda",
+                    "role": "methodist"
+                }
+            ]
+        }
+    },
+    "ContactsPage": {
+        "title": "Our Contacts",
+        "description": "Ready to start learning or have questions? We are always in touch and happy to help you choose the perfect program.",
+        "email": {
+            "label": "Write to us",
+            "desc": "We respond to requests within 24 hours."
+        },
+        "office": {
+            "label": "Our Office",
+            "desc": "We are waiting for you for a trial lesson and consultation.",
+            "address": "Ekibastuz, Mashkhur Zhusup St., 85B"
+        },
+        "phone": {
+            "label": "Call us",
+            "desc": "Working hours Mon-Fri from 09:00 to 20:00."
+        },
+        "chat": {
+            "label": "Social Networks",
+            "desc": "Follow the news and write to Direct."
+        }
+    },
+    "MemoriesPage": {
+        "title": "Our Memories",
+        "description": "More than just lessons. Bright moments, travels, and live communication that unite us.",
+        "back": "Back to albums",
+        "gallery_desc": "Photo report from our event. Scroll down to see more.",
+        "items": {
+            "borovoe-2025": {
+                "title": "Summer Camp: Borovoe",
+                "subtitle": "July 2025"
+            },
+            "london-2025": {
+                "title": "London Study Tour",
+                "subtitle": "May 2025"
+            },
+            "cinema-club": {
+                "title": "Speaking Club: Cinema",
+                "subtitle": "Weekly meetings"
+            },
+            "england-2024": {
+                "title": "English Summer Camp",
+                "subtitle": "July 2024"
+            },
+            "christmas-2024": {
+                "title": "Christmas Party",
+                "subtitle": "December 2024"
+            },
+            "debate-club": {
+                "title": "Debate Club Finals",
+                "subtitle": "March 2025"
+            }
+        }
+    }
+}
