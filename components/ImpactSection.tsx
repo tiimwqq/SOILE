@@ -1,7 +1,7 @@
 "use client"
 
 import { Badge } from "@/components/ui/badge"
-import { CirclePlus } from "lucide-react"
+
 import Image from "next/image"
 import { useTranslations } from "next-intl"
 

@@ -13,7 +13,7 @@ interface MemoryCardProps {
 
 export function MemoryCard({ src, alt, width, height, index }: MemoryCardProps) {
     const duration = 0.5
-    const delay = Math.random() * 0.2 // Small random delay for staggered effect
+    const delay = (index % 5) * 0.1 // Deterministic delay for stagger effect
 
     return (
         <motion.div

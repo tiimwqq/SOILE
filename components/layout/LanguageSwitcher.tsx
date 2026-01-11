@@ -20,11 +20,7 @@ export function LanguageSwitcher() {
         router.replace(pathname, { locale: newLocale })
     }
 
-    const localeNames: Record<string, string> = {
-        ru: "Русский",
-        kk: "Қазақша",
-        en: "English",
-    }
+
 
     return (
         <DropdownMenu>

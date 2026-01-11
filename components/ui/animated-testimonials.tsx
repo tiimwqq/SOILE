@@ -1,7 +1,7 @@
 "use client";
 import { IconArrowLeft, IconArrowRight } from "@tabler/icons-react";
 import { motion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 
 type Testimonial = {
@@ -20,13 +20,13 @@ export const AnimatedTestimonials = ({
 }) => {
     const [active, setActive] = useState(0);
 
-    const handleNext = () => {
+    const handleNext = useCallback(() => {
         setActive((prev) => (prev + 1) % testimonials.length);
-    };
+    }, [testimonials.length]);
 
-    const handlePrev = () => {
+    const handlePrev = useCallback(() => {
         setActive((prev) => (prev - 1 + testimonials.length) % testimonials.length);
-    };
+    }, [testimonials.length]);
 
     const isActive = (index: number) => {
         return index === active;
@@ -37,7 +37,7 @@ export const AnimatedTestimonials = ({
             const interval = setInterval(handleNext, 5000);
             return () => clearInterval(interval);
         }
-    }, [autoplay]);
+    }, [autoplay, handleNext]);
 
     return (
         <div className="mx-auto max-w-sm px-4 py-20 font-sans antialiased md:max-w-4xl md:px-8 lg:px-12">

@@ -1,16 +1,13 @@
 
-import { ArrowRight, BookOpen, Clock, Users, Trophy } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import Image from "next/image"
 
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import FeaturesTabs from "@/components/FeaturesTabs"
 import ImpactSection from "@/components/ImpactSection"
 import TestimonialsSection from "@/components/TestimonialsSection"
 import MapSection from "@/components/MapSection"
-import { Link } from "@/i18n/routing"
-import { WavyBackground } from "@/components/ui/wavy-background"
 
 import { useTranslations } from "next-intl"
 

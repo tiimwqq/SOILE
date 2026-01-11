@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+;
 import { useTranslations } from "next-intl";
 
 export default function StorySection() {

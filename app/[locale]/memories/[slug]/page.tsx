@@ -4,7 +4,7 @@ import { MemoryCard } from "@/components/memories/MemoryCard"
 import { Button } from "@/components/ui/button"
 import { ArrowLeft } from "lucide-react"
 import { Link } from "@/i18n/routing"
-import { useEffect, useState } from "react"
+
 import { use } from "react"
 import { useTranslations } from "next-intl"
 
@@ -15,7 +15,7 @@ interface Params {
 export default function MemoryDetailsPage({ params }: { params: Promise<Params> }) {
     const { slug } = use(params)
     const t = useTranslations('MemoriesPage')
-    const [isReady, setIsReady] = useState(false)
+
 
     // Format title from slug: "borovoe-2025" -> "Borovoe 2025"
     // Using translation if available, otherwise fallback to slug formatter
@@ -29,7 +29,7 @@ export default function MemoryDetailsPage({ params }: { params: Promise<Params> 
     // Let's assume keys exist for valid slugs.
 
     // Since slug is dynamic, we can't be purely type-safe easily without casting or loose types.
-    // @ts-ignore
+
     const title = t.has(`items.${slug}.title`) ? t(`items.${slug}.title`) : slug
         .split("-")
         .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
@@ -37,9 +37,10 @@ export default function MemoryDetailsPage({ params }: { params: Promise<Params> 
 
     // Generate deterministic mock data
     const photos = Array.from({ length: 20 }).map((_, i) => {
-        // Randomize aspect ratio: some tall, some wide, some square
+        // Deterministic aspect ratio based on index
         const width = 600;
-        const height = [400, 600, 800, 1000][Math.floor(Math.random() * 4)];
+        const heights = [400, 600, 800, 1000];
+        const height = heights[i % heights.length];
         return {
             id: i,
             src: `https://picsum.photos/seed/${slug}-${i}/${width}/${height}`,
